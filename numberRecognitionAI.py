@@ -3,7 +3,7 @@ import pygame
 import sys
 import tensorflow
 if len(sys.argv) != 2:
-    sys.exit("Usage: python recognition.py model")
+    sys.exit("Usage: python numberRecognitionAI.py model")
 model = tensorflow.keras.models.load_model(sys.argv[1])
 black = (0, 0, 0)
 white = (255, 255, 255)
