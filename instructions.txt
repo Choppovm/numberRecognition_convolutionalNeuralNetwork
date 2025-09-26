@@ -1,0 +1,6 @@
+1. cd to this folder directory (download the repo)
+2. (if model already exists skip to 3) python trainNumberAI.py model.keras
+3. python numberRecognitionAI.py model.keras
+
+More epochs = more accurate but far slower. Wouldn't touch to be honest.
+Also AI is very picky in terms of font; draw number exactly how its shown to get accurate results.
