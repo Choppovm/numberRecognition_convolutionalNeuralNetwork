@@ -22,3 +22,12 @@ This means you need to write numbers in basically the same way the training data
 
 ## Does the model already exist?
 no. train it yourself by reading instructions.txt. you'll get to see how it works, too.
+
+## What's a good number of epochs to train it on?
+10 is the one I started out with, but it's on you to test around.
+
+Go too high, e.g. 20, and you get overfitting - only the EXACT training data is accurate with everything else being wrong.
+
+Go too low, e.g. 1, and you may get accurate results every now and then but it may be wrong in general.
+
+I'd personally use 5 or 10.
